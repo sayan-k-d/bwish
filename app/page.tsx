@@ -301,7 +301,7 @@ export default function BirthdayWish() {
               className="animate-fadeIn text-lg sm:text-xl md:text-2xl lg:text-3xl font-medium text-yellow-200"
               style={{
                 animationDelay: "1s",
-                animationDuration: "2s",
+                animationDuration: "5s",
                 animationFillMode: "backwards",
               }}
             >
@@ -312,7 +312,7 @@ export default function BirthdayWish() {
               className="animate-fadeIn"
               style={{
                 animationDelay: "3s",
-                animationDuration: "2s",
+                animationDuration: "5s",
                 animationFillMode: "backwards",
               }}
             >
@@ -326,7 +326,7 @@ export default function BirthdayWish() {
               className="animate-fadeIn text-lg sm:text-xl md:text-2xl lg:text-3xl font-medium text-purple-200"
               style={{
                 animationDelay: "5s",
-                animationDuration: "2s",
+                animationDuration: "5s",
                 animationFillMode: "backwards",
               }}
             >
@@ -337,7 +337,7 @@ export default function BirthdayWish() {
               className="animate-fadeIn"
               style={{
                 animationDelay: "7s",
-                animationDuration: "2s",
+                animationDuration: "5s",
                 animationFillMode: "backwards",
               }}
             >
@@ -351,7 +351,7 @@ export default function BirthdayWish() {
               className="animate-fadeIn text-lg sm:text-xl md:text-2xl lg:text-3xl font-medium text-pink-200 flex flex-wrap items-center justify-center gap-2 sm:gap-3"
               style={{
                 animationDelay: "9s",
-                animationDuration: "2s",
+                animationDuration: "5s",
                 animationFillMode: "backwards",
               }}
             >
@@ -365,7 +365,7 @@ export default function BirthdayWish() {
               className="animate-fadeIn"
               style={{
                 animationDelay: "11s",
-                animationDuration: "2s",
+                animationDuration: "5s",
                 animationFillMode: "backwards",
               }}
             >
@@ -391,15 +391,15 @@ export default function BirthdayWish() {
             <div className="relative scale-75 sm:scale-90 md:scale-100">
               {/* Cake layers */}
               <div className="relative">
-                {/* Bottom layer */}
-                <div className="w-40 sm:w-48 h-14 sm:h-16 bg-gradient-to-b from-pink-400 to-pink-500 rounded-lg shadow-2xl"></div>
-                {/* Frosting waves bottom */}
-                <div className="absolute top-0 left-0 right-0 flex justify-around">
-                  {[...Array(8)].map((_, i) => (
+                {/* Top layer */}
+                <div className="w-24 sm:w-32 h-10 sm:h-12 bg-gradient-to-b from-yellow-300 to-yellow-400 rounded-lg shadow-lg mx-auto -mt-2 relative z-15"></div>
+                {/* Frosting waves top */}
+                <div className="absolute top-0 left-8 right-8 flex justify-around z-30">
+                  {[...Array(6)].map((_, i) => (
                     <div
                       key={i}
-                      className="w-5 sm:w-6 h-2 sm:h-3 bg-pink-300 rounded-b-full"
-                    ></div>
+                      className="w-3 sm:w-4 h-1.5 sm:h-2 bg-yellow-200 rounded-t-full"
+                    />
                   ))}
                 </div>
 
@@ -415,15 +415,15 @@ export default function BirthdayWish() {
                   ))}
                 </div>
 
-                {/* Top layer */}
-                <div className="w-24 sm:w-32 h-10 sm:h-12 bg-gradient-to-b from-yellow-300 to-yellow-400 rounded-lg shadow-lg mx-auto -mt-2 relative z-20"></div>
-                {/* Frosting waves top */}
-                <div className="absolute top-22 sm:top-26 left-8 right-8 flex justify-around">
-                  {[...Array(6)].map((_, i) => (
+                {/* Bottom layer */}
+                <div className="w-40 sm:w-48 h-14 sm:h-16 bg-gradient-to-b from-pink-400 to-pink-500 rounded-lg shadow-2xl"></div>
+                {/* Frosting waves bottom */}
+                <div className="absolute bottom-[-0.5] left-0 right-0 flex justify-around">
+                  {[...Array(8)].map((_, i) => (
                     <div
                       key={i}
-                      className="w-3 sm:w-4 h-1.5 sm:h-2 bg-yellow-200 rounded-b-full"
-                    ></div>
+                      className="w-5 sm:w-6 h-2 sm:h-3 bg-pink-300 rounded-b-full"
+                    />
                   ))}
                 </div>
 
